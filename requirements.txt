@@ -1,0 +1,8 @@
+streamlit
+langchain-chroma
+langchain-huggingface
+langchain-groq
+langchain-core
+python-dotenv
+pypdf
+sentence-transformers
